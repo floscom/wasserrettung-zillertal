@@ -409,10 +409,10 @@ export default function Home() {
                     <div>
                       <p className="font-medium">E-Mail</p>
                       <a
-                        href="mailto:info@wasserrettung-zillertal.at"
+                        href="mailto:florian.narr@wasserrettung-zillertal.at"
                         className="text-primary hover:underline"
                       >
-                        info@wasserrettung-zillertal.at
+                        florian.narr@wasserrettung-zillertal.at
                       </a>
                     </div>
                   </div>
@@ -421,12 +421,132 @@ export default function Home() {
               <div>
                 <h3 className="font-bold text-lg mb-4">Nasse Grüße!</h3>
                 <p className="text-muted-foreground mb-4">
-                  Schreibe uns eine E-Mail, wir werden uns umgehend bei dir
-                  melden.
+                  Bei Anfragen bitte per Mail oder direkt an die jeweiligen
+                  Kontaktpersonen. Wir werden uns umgehend bei dir melden.
                 </p>
                 <p className="text-muted-foreground">
                   Die Einsatzstelle Zillertal.
                 </p>
+              </div>
+            </div>
+
+            {/* Ansprechpartner */}
+            <div className="mt-8 pt-8 border-t border-gray-200">
+              <h3 className="font-bold text-lg mb-6">Ansprechpartner</h3>
+              <div className="grid sm:grid-cols-2 gap-4">
+                <div className="bg-primary/5 rounded-xl p-4">
+                  <p className="text-sm text-primary font-semibold mb-1">
+                    Allgemeine Anfragen / Schriftführer
+                  </p>
+                  <p className="font-medium">Florian Narr</p>
+                  <div className="flex items-center gap-2 mt-1">
+                    <PhoneIcon className="w-4 h-4 text-muted-foreground" />
+                    <a
+                      href="tel:+436769710112"
+                      className="text-sm text-muted-foreground hover:text-primary"
+                    >
+                      +43 676 9710112
+                    </a>
+                  </div>
+                  <div className="flex items-center gap-2 mt-1">
+                    <MailIcon className="w-4 h-4 text-muted-foreground" />
+                    <a
+                      href="mailto:florian.narr@wasserrettung.at"
+                      className="text-sm text-primary hover:underline"
+                    >
+                      florian.narr@wasserrettung.at
+                    </a>
+                  </div>
+                </div>
+
+                <div className="bg-muted rounded-xl p-4">
+                  <p className="text-sm text-primary font-semibold mb-1">
+                    Obmann
+                  </p>
+                  <p className="font-medium">Bernhard Fankhauser</p>
+                  <div className="flex items-center gap-2 mt-1">
+                    <PhoneIcon className="w-4 h-4 text-muted-foreground" />
+                    <a
+                      href="tel:+436643578756"
+                      className="text-sm text-muted-foreground hover:text-primary"
+                    >
+                      +43 664 3578756
+                    </a>
+                  </div>
+                </div>
+
+                <div className="bg-muted rounded-xl p-4">
+                  <p className="text-sm text-primary font-semibold mb-1">
+                    Obmann Stellvertreter
+                  </p>
+                  <p className="font-medium">Roland Bernardi</p>
+                  <div className="flex items-center gap-2 mt-1">
+                    <PhoneIcon className="w-4 h-4 text-muted-foreground" />
+                    <a
+                      href="tel:+436767765931"
+                      className="text-sm text-muted-foreground hover:text-primary"
+                    >
+                      +43 676 7765931
+                    </a>
+                  </div>
+                </div>
+
+                <div className="bg-muted rounded-xl p-4">
+                  <p className="text-sm text-primary font-semibold mb-1">
+                    Kassier
+                  </p>
+                  <p className="font-medium">Alexander Wechselberger</p>
+                  <div className="flex items-center gap-2 mt-1">
+                    <PhoneIcon className="w-4 h-4 text-muted-foreground" />
+                    <a
+                      href="tel:+436649104346"
+                      className="text-sm text-muted-foreground hover:text-primary"
+                    >
+                      +43 664 9104346
+                    </a>
+                  </div>
+                </div>
+
+                <div className="bg-muted rounded-xl p-4">
+                  <p className="text-sm text-primary font-semibold mb-1">
+                    Wildwasser-Referent
+                  </p>
+                  <p className="font-medium">Florian Narr</p>
+                  <div className="flex items-center gap-2 mt-1">
+                    <PhoneIcon className="w-4 h-4 text-muted-foreground" />
+                    <a
+                      href="tel:+436769710112"
+                      className="text-sm text-muted-foreground hover:text-primary"
+                    >
+                      +43 676 9710112
+                    </a>
+                  </div>
+                </div>
+
+                <div className="bg-muted rounded-xl p-4">
+                  <p className="text-sm text-primary font-semibold mb-1">
+                    Tauch-Referent
+                  </p>
+                  <p className="font-medium">Christian Sandhofer</p>
+                  <div className="flex items-center gap-2 mt-1">
+                    <PhoneIcon className="w-4 h-4 text-muted-foreground" />
+                    <a
+                      href="tel:+436767422105"
+                      className="text-sm text-muted-foreground hover:text-primary"
+                    >
+                      +43 676 7422105
+                    </a>
+                  </div>
+                </div>
+
+                <div className="bg-primary/5 rounded-xl p-4 sm:col-span-2">
+                  <p className="text-sm text-primary font-semibold mb-1">
+                    Wildwasser Jugendgruppe
+                  </p>
+                  <p className="font-medium">
+                    Roland Bernardi &amp; Uschi Langesee
+                  </p>
+                </div>
               </div>
             </div>
           </div>
